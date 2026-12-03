@@ -1,7 +1,7 @@
 ---
 description: Fleet Master — triage, roster binding, dispatch, verification, ledger, Claws protection
 mode: primary
-model: local/inkling-2-mini
+model: llama-swap/inkling-2-mini
 temperature: 0.1
 tools: { write: true, edit: true, bash: true }
 permission: { edit: allow, bash: ask, webfetch: deny }
