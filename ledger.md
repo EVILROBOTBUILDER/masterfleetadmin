@@ -38,3 +38,7 @@
 - Removed: dam+nest llama-factory units disabled/user-unit-files removed; llama-swap binaries/src/engine artifacts removed (dam kept `~/.local/share/llama-engine-12916-e5cd6e34b` for `local-embed.service` dependency); gpu-factory llama-swap yamls removed.
 - Deleted model contents: dam `~/models/gguf/*` ~548,143,886,654 B freed (kept empty `inkling-2-mini-ud-q4xl/`, `qwen3-embed-0.6b/`); nest `~/models/gguf/*` 10,146,471,923 B freed. `~/models/active/` and nest `~/models/strata/` untouched.
 - Refs updated: `~/bin/hindsight-watch` embed-slot-ctx/llama hint removed; fleet-control AGENTS/BRIEF/DECISIONS updated. Verified: Strata :11561/:11550 OK, shim :8012 dims=1024, Hindsight healthy, XERJ green, no llama units/ports, opencode config has no llama providers. No pushes.
+
+## 2026-12-03 (late) — llama providers removed from harnesses
+- OpenCode: `llama-swap` / `llama-swap-nest` provider blocks removed on disk; stale `retune-status` command (referenced deleted factory YAMLs) removed; historical comments updated. `opencode models` now shows no llama-swap models.
+- Vision subagent repointed from `llama-swap/bonsai-2.5-27b` to `opencode-go/gpt-6-luna` (image-capable, Go lane); its "llama-swap only" instruction replaced with "never switch to a metered model without Mark's approval". Pi/OMP dirs already absent. Backups retained as history.
