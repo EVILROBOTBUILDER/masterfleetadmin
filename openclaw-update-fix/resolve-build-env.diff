@@ -1,0 +1,13 @@
+diff --git a/src/infra/update-runner-git-commands.ts b/src/infra/update-runner-git-commands.ts
+--- a/src/infra/update-runner-git-commands.ts
++++ b/src/infra/update-runner-git-commands.ts
+@@
+ export function resolveBuildEnv(env: NodeJS.ProcessEnv, buildCacheRoot: string): NodeJS.ProcessEnv {
+   return {
+     ...env,
+     OPENCLAW_UPDATE_IN_PROGRESS: "1",
+     NODE_OPTIONS: resolveBuildNodeOptions(env.NODE_OPTIONS ?? process.env.NODE_OPTIONS),
+     BUILD_ALL_CACHE_ROOT: buildCacheRoot,
++    OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB: env.OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB ?? process.env.OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB ?? "8192",
+   };
+ }
