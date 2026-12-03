@@ -32,3 +32,9 @@
 
 ## 2026-12-03 (late) — claws are couriers only
 - Mark: "their plan is at 90%, do not use them for work, just couriers." Combined with the prior order: claws sit quiet on board work, BEE handles the mail, and the claws' role now is courier/messaging only. No further work dispatch, heartbeat invokes, or task pushes from ROBIN; the remaining in-review items wait on Mark's authority decisions, not claw execution.
+
+## 2026-12-03 (late) — llama-swap / llama.cpp factory removal
+- Mark ordered: remove llama-swap/llama.cpp and all gguf models (no NAS backup), keep Strata lanes, local embed shim, Hindsight, XERJ, claws, gateway.
+- Removed: dam+nest llama-factory units disabled/user-unit-files removed; llama-swap binaries/src/engine artifacts removed (dam kept `~/.local/share/llama-engine-12916-e5cd6e34b` for `local-embed.service` dependency); gpu-factory llama-swap yamls removed.
+- Deleted model contents: dam `~/models/gguf/*` ~548,143,886,654 B freed (kept empty `inkling-2-mini-ud-q4xl/`, `qwen3-embed-0.6b/`); nest `~/models/gguf/*` 10,146,471,923 B freed. `~/models/active/` and nest `~/models/strata/` untouched.
+- Refs updated: `~/bin/hindsight-watch` embed-slot-ctx/llama hint removed; fleet-control AGENTS/BRIEF/DECISIONS updated. Verified: Strata :11561/:11550 OK, shim :8012 dims=1024, Hindsight healthy, XERJ green, no llama units/ports, opencode config has no llama providers. No pushes.
