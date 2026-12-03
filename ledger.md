@@ -29,3 +29,6 @@
 ## 2026-12-03 (late) — OpenClaw 2026.12.1 update unblocked on paper
 - Nest local lane found the root cause: `src/update/prepare-git.ts` (~line 26) and `src/infra/update-runner-git-commands.ts:resolveBuildEnv` (~line 173) never carry `OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB` into the build child, while `scripts/tsdown-build.mts` honors it (explicitHeapMb === null). Patches (`openclaw-update-fix/*.diff`), standalone test (`test-heap-env.mjs` → PASS on re-run) and `RUNBOOK.md` merged here.
 - NOT executed: no patch applied to dam source, no `openclaw update`, no gateway restart. Runbook requires Mark's explicit approval first. Wrong-profile trial 353dc496 must not be activated; update tool must target bee profile (ws://127.0.0.1:18789), not :18790.
+
+## 2026-12-03 (late) — claws are couriers only
+- Mark: "their plan is at 90%, do not use them for work, just couriers." Combined with the prior order: claws sit quiet on board work, BEE handles the mail, and the claws' role now is courier/messaging only. No further work dispatch, heartbeat invokes, or task pushes from ROBIN; the remaining in-review items wait on Mark's authority decisions, not claw execution.
