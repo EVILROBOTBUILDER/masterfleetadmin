@@ -15,3 +15,9 @@
 - openrouter-free gains recursive/flint-v1.1:free (262144 ctx, 235929 max output, tools, $0, text->text) — smoke test PASS (FLINT_OK). Free lane for bounded coding/agent tasks; NOT wired into the coder lane (hy4-flash stays coder).
 - Subagent usage: muse-spark-1.3 on botspace for heavy tasks; hy4-flash for coder tasks (Mark's order). Subagents get their own worktrees via courier isolate (Mark: reuse them).
 - Fleet health + optimization audit dispatched (ses_dc2d96d4dffeFrGP3NyYiOgtYX, muse-spark-1.3, isolated worktree).
+
+## 2026-12-03 (health audit integration)
+- OMP coding-local bug FIXED by hand (parent): ~/.omp/agent/config.yml line 20 ...:high → ...:medium (only medium maps for ornith; Pi confirms). Backup: config.yml.bak-20261203-pre-ornith-fix. NOT live-probed (avoid GPU eviction of resident iq3s).
+- Register deduplicated + committed in fleet-control/hive: main table rows hornet-hourly-report, usage-30min-check, game-25min-check (CANCELLED); duplicate daily-factory-watch orphan dropped. Commit 8201a98.
+- Courier worktree branch merged into masterfleetadmin main (b498ad8): audits/2026-12-03-fleet-health.md + 2 proposals.
+- Remaining Mark decisions: OTL MCP mount in ~/.omp/agent/mcp.json still live (game stopped — mount left; Mark decides). Pi stale muse-1.2 overrides (harmless, prune next sync). OMP fix NOT live-probed.
