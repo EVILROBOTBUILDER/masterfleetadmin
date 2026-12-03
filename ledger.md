@@ -21,3 +21,7 @@
 - Register deduplicated + committed in fleet-control/hive: main table rows hornet-hourly-report, usage-30min-check, game-25min-check (CANCELLED); duplicate daily-factory-watch orphan dropped. Commit 8201a98.
 - Courier worktree branch merged into masterfleetadmin main (b498ad8): audits/2026-12-03-fleet-health.md + 2 proposals.
 - Remaining Mark decisions: OTL MCP mount in ~/.omp/agent/mcp.json still live (game stopped — mount left; Mark decides). Pi stale muse-1.2 overrides (harmless, prune next sync). OMP fix NOT live-probed.
+## 2026-12-03 (evening, continued)
+- Fleet Town office refactor: worktree worker + muse lane merged (repo hygiene, concise agent files, roster binding applied, model refs fixed, binding.log). Local inkling deep review → fixes applied (slot-a=hy4 good-coder / slot-b=iceman fast-light, CLAWS one-probe form, roster guard, reviewer hardening).
+- Claws pulse: all five answered; needs Mark — reports-to ruling (chart says BEE; settled), P0 console actions, doc cleanups (approved, sent), Bill Reminder cron (approved, no bill sends without review).
+- SearXNG REMOVED fleet-wide (LVR-1005): nest docker/volume/image/unit/files/data deleted; dam stale config entry, ~/bin/searx, research-engine repointed to OpenCode websearch, monitor probes dropped. No archive. Claws/harnesses on OpenCode hosted websearch (+Exa fallback), claws MCP verified live.
