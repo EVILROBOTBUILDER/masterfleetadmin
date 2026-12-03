@@ -7,3 +7,11 @@
 - Game orchestrator: STOPPED by Mark ("stop game dev"). Static lane committed (branch parity-server/P00b); live measurement blocked on broken input layer + game only just restarted. 25-min automation cancelled. Game orchestrator session not under my tree — sent stop order; report received (partial).
 - Register: hornet-hourly-report + usage-30min-check + game-25min-check (cancelled) added to NAMED-AUTOMATION.md (commit pending).
 - masterfleetadmin worktree created (this directory). Opencode session cwd not yet moved — done via tools.opencode.session.move next.
+
+## 2026-12-03 (continued)
+- game-25min-check automation CANCELLED (Mark: stop game dev). Game orchestrator (ses_dc6e0a716ffeGqNePrHrpAbb5b) sent stop order; report: nothing running, game NOT driven, static RE committed (parity-server/P00b, 13d9101e); live measurement blocked on broken input layer; live lane not restarted.
+- NAMED-AUTOMATION.md register fixed + committed (6bcf9a6): hornet-hourly-report, usage-30min-check, game-25min-check (cancelled), daily-factory-watch.
+- masterfleetadmin created as default worktree; session moved there; llama.cpp prunable worktree (llama-8e23) pruned; e5cd6e34/ripple/inkling-trial kept.
+- openrouter-free gains recursive/flint-v1.1:free (262144 ctx, 235929 max output, tools, $0, text->text) — smoke test PASS (FLINT_OK). Free lane for bounded coding/agent tasks; NOT wired into the coder lane (hy4-flash stays coder).
+- Subagent usage: muse-spark-1.3 on botspace for heavy tasks; hy4-flash for coder tasks (Mark's order). Subagents get their own worktrees via courier isolate (Mark: reuse them).
+- Fleet health + optimization audit dispatched (ses_dc2d96d4dffeFrGP3NyYiOgtYX, muse-spark-1.3, isolated worktree).
