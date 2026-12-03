@@ -22,10 +22,8 @@ Protected resources (never fleet capacity):
 - Reserved RAM/VRAM: none. No GPU reservation; no local concurrency reservation.
 
 Monitorable (the ONLY allowed read-only health check):
-- One check: curl http://127.0.0.1:18789/health expecting HTTP 200 (gateway liveness).
-  (Equivalent bare form used by all five claws: curl http://127.0.0.1:18789/ expecting 200.
-  Reference only, run by the fleet as its health probe: /home/mark/bin/claw-health-check.sh —
-  read-only on gateway/port, writes fleet state, never restarts the Claws.)
+- curl http://127.0.0.1:18789/health expecting HTTP 200 (gateway liveness).
+  No other probe; never restart the Claws.
 
 Standing orders (pre-approved by mark):
 - Nightly: fleet-backup.timer (04:00 America/Edmonton, dam, Persistent=true) —
@@ -40,5 +38,5 @@ Standing orders (pre-approved by mark):
 Fleet may: monitor via the listed check, alert mark, back up per standing order.
 Fleet may NEVER: dispatch, edit, restart, update, read secrets, borrow models or resources.
 Exceptions: explicit single-use approval from mark, logged in incidents.jsonl.
-Until every FILL is completed: DEFAULT DENY on anything Claws-related.
+Anything Claws-related not covered above: DEFAULT DENY.
 (Filled 2026-12-03 from the claws' own declarations (all five) — nothing invented.)
