@@ -25,3 +25,7 @@
 - Fleet Town office refactor: worktree worker + muse lane merged (repo hygiene, concise agent files, roster binding applied, model refs fixed, binding.log). Local inkling deep review → fixes applied (slot-a=hy4 good-coder / slot-b=iceman fast-light, CLAWS one-probe form, roster guard, reviewer hardening).
 - Claws pulse: all five answered; needs Mark — reports-to ruling (chart says BEE; settled), P0 console actions, doc cleanups (approved, sent), Bill Reminder cron (approved, no bill sends without review).
 - SearXNG REMOVED fleet-wide (LVR-1005): nest docker/volume/image/unit/files/data deleted; dam stale config entry, ~/bin/searx, research-engine repointed to OpenCode websearch, monitor probes dropped. No archive. Claws/harnesses on OpenCode hosted websearch (+Exa fallback), claws MCP verified live.
+
+## 2026-12-03 (late) — OpenClaw 2026.12.1 update unblocked on paper
+- Nest local lane found the root cause: `src/update/prepare-git.ts` (~line 26) and `src/infra/update-runner-git-commands.ts:resolveBuildEnv` (~line 173) never carry `OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB` into the build child, while `scripts/tsdown-build.mts` honors it (explicitHeapMb === null). Patches (`openclaw-update-fix/*.diff`), standalone test (`test-heap-env.mjs` → PASS on re-run) and `RUNBOOK.md` merged here.
+- NOT executed: no patch applied to dam source, no `openclaw update`, no gateway restart. Runbook requires Mark's explicit approval first. Wrong-profile trial 353dc496 must not be activated; update tool must target bee profile (ws://127.0.0.1:18789), not :18790.
