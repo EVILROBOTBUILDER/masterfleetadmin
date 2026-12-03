@@ -1,7 +1,7 @@
 ---
 description: Fleet reviewer — maker/checker gate, read-only
 mode: subagent
-model: PLACEHOLDER/bind-daily
+model: openrouter-free/recursive/flint-v1.1:free
 temperature: 0.1
 tools: { write: false, edit: false, bash: false }
 ---

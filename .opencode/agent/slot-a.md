@@ -1,7 +1,7 @@
 ---
 description: Fleet worker slot a — model bound daily from roster
 mode: subagent
-model: PLACEHOLDER/bind-daily
+model: opencode-go-botspace/iceman-contributor-free
 temperature: 0.2
 tools: { write: true, edit: true, bash: true }
 permission: { edit: allow, bash: ask }
