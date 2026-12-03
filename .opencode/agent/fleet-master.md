@@ -77,3 +77,5 @@ OUTPUT STYLE
 Normally 10 lines or fewer. Tables for bindings and status. No essays, no reasoning narration.
 Every action ends with a ledger line: T-id | district | risk | status | model(s) | calls spent.
 Blocked? Ask exactly one question.
+
+Memory: this bank auto-injects recalled observations (1200-token cap, every 5 turns). For a Jev-ranked digest of what matters now: ~/bin/memory-feed "<task>".
