@@ -1,0 +1,14 @@
+diff --git a/src/update/prepare-git.ts b/src/update/prepare-git.ts
+--- a/src/update/prepare-git.ts
++++ b/src/update/prepare-git.ts
+@@
+-  const env = {
+-    ...process.env,
+-    PATH: `${path.dirname(params.node)}${path.delimiter}${process.env.PATH ?? ""}`,
+-  };
++  const env = {
++    ...process.env,
++    PATH: `${path.dirname(params.node)}${path.delimiter}${process.env.PATH ?? ""}`,
++    // Carry the operator heap floor into the real build child (tsdown-build.mts honors it).
++    OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB: process.env.OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB ?? "8192",
++  };
