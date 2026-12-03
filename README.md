@@ -9,5 +9,5 @@ Mark's standing orders:
 - 30-min usage + bad-request check
 - never touch OTL/Unity (Mark's lane) — STOP on the game orchestrator
 - subagent lanes: muse-spark-1.3-contributor (heavy/plan), hy4-flash (good-coder = slot-a), iceman-contributor-free (fast/light = slot-b), flint-v1.1:free (reviewer)
-- worktrees: make subagent worktrees, reuse them
+- worktrees: managed lane trees at ~/.local/share/opencode/worktree/6ef5c5/lane-{local,muse,hy4} (branches agent/local|muse|hy4) — reuse them for subagent work; commit on the lane branch, never a throwaway tree
 - factory changes via cloud spec (Mark's word)
