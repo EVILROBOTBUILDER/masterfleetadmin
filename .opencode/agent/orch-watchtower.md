@@ -1,7 +1,7 @@
 ---
 description: watchtower orchestrator — plans only, never executes
 mode: subagent
-model: PLACEHOLDER/bind-daily
+model: opencode-go-botspace/muse-spark-1.3-contributor
 temperature: 0.2
 tools: { write: false, edit: false, bash: false }
 ---

@@ -8,6 +8,6 @@ This workspace holds: session ledgers, audit specs, reports, notes.
 Mark's standing orders:
 - 30-min usage + bad-request check
 - never touch OTL/Unity (Mark's lane) — STOP on the game orchestrator
-- free lanes for subagents: muse-spark-1.3 on botspace (heavy), hy4-flash for good-coder
+- subagent lanes: opencode-go-botspace/muse-spark-1.3-contributor (heavy), opencode-go-botspace/hy4-flash (coder)
 - worktrees: make subagent worktrees, reuse them
 - factory changes via cloud spec (Mark's word)
